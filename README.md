@@ -1,1 +1,1 @@
-# campus
+# 7th_sem
